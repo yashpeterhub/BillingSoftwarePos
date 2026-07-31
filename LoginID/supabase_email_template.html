@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify Your Shringar Mandir Account</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 0;
+            color: #333333;
+        }
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background-color: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e0e6e4;
+        }
+        .header {
+            background-color: #00694C; /* Brand Emerald Green */
+            padding: 32px;
+            text-align: center;
+            color: #ffffff;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+        .content {
+            padding: 40px 32px;
+            line-height: 1.6;
+        }
+        .content p {
+            margin: 0 0 16px 0;
+            font-size: 15px;
+            color: #4a5553;
+        }
+        
+        /* 🚨 HIGHLIGHTED OTP CONTAINER SECTION 🚨 */
+        .otp-container {
+            background: linear-gradient(135deg, #f0f7f4 0%, #e6f2ed 100%);
+            border: 2px dashed #00694C;
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 105, 76, 0.04);
+        }
+        .otp-label {
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #00694C;
+            margin-bottom: 8px;
+        }
+        .otp-code {
+            font-size: 38px;
+            font-weight: 800;
+            letter-spacing: 6px;
+            color: #00694C;
+            margin: 0;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        
+        .footer {
+            background-color: #f9fbfb;
+            padding: 24px 32px;
+            border-top: 1px solid #eef2f1;
+            text-align: center;
+            font-size: 13px;
+            color: #8c9694;
+        }
+        .footer p {
+            margin: 0 0 8px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Shringar Mandir</h1>
+        </div>
+        <div class="content">
+            <p>Hello there,</p>
+            <p>Thank you for registering as a retail client at Shringar Mandir! To complete your new registration and activate your account, please verify your email address by entering the 6-digit verification code below:</p>
+            
+            <!-- OTP Box Section -->
+            <div class="otp-container">
+                <div class="otp-label">Verification OTP Code</div>
+                <div class="otp-code">{{ .Token }}</div>
+            </div>
+            
+            <p>Please note that this verification code is secure and will expire in 20 minutes for your safety. Do not share this OTP with anyone.</p>
+            <p>If you did not initiate this registration request, please ignore this email.</p>
+        </div>
+        <div class="footer">
+            <p>&copy; 2026 Shringar Mandir Retail Inc. All rights reserved.</p>
+            <p>Deep Emerald POS Suite</p>
+        </div>
+    </div>
+</body>
+</html>
